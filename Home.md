@@ -1,1 +1,1 @@
-Welcome to the Course_work wiki!
+Welcome to the clothes_advisor wiki!
